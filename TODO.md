@@ -1,0 +1,4 @@
+- Edit index.html: Change hardcoded "November 2025" to dynamic id="monthYear" ✓
+- Edit script.js: Add logic to get current date, calculate first day and days in month, update header text ✓
+- Fix currentDate in event loop to use dynamic year and month ✓
+- Test the calendar displays current month correctly
